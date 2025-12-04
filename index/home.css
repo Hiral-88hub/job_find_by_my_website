@@ -1,0 +1,693 @@
+* {
+    scroll-behavior: smooth;
+}
+
+.container-fluid-1 {
+    background-color: white;
+}
+
+/*keyword search*/
+#comlist {
+    width: 175px;
+    height: auto;
+    background-color: white !important;
+    color: black;
+    border: 2px solid white !important;
+    position: absolute !important;  /* Ensure it appears above */
+    z-index: 9999 !important;       /* High z-index to stay on top */
+    display: none; 
+
+}
+
+#comlist li {
+    padding: 10px;
+    cursor: pointer;
+}
+
+#comlist li:hover {
+    background-color: #f0f0f0;
+}
+
+#joblist {
+    width: 175px;
+    height: auto;
+    background-color: white !important;
+    color: black;
+    border: 2px solid white !important;
+    position: absolute !important;  /* Ensure it appears above */
+    z-index: 9999 !important;       /* High z-index to stay on top */
+    display: none; 
+
+}
+
+#joblist li {
+    padding: 10px;
+    cursor: pointer;
+}
+
+#joblist li:hover {
+    background-color: #f0f0f0;
+}
+
+#citylist {
+    width: 175px;
+    height: auto;
+    background-color: white !important;
+    color: black;
+    border: 2px solid white !important;
+    position: absolute !important;  /* Ensure it appears above */
+    z-index: 9999 !important;       /* High z-index to stay on top */
+    display: none; 
+
+}
+
+#citylist li {
+    padding: 10px;
+    cursor: pointer;
+}
+
+#citylist li:hover {
+    background-color: #f0f0f0;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+.conteiner-fluid {
+    background-color: white;
+}
+
+#company {
+    background-color: white;
+}
+
+.main {
+
+    padding-top: 10px;
+    width: 100%;
+    height: 80vh;
+    /*background: linear-gradient(rgba(0,0,120,0.3),rgba(0,0,121,0.3)),url("img/annie-spratt-QckxruozjRg-unsplash.jpg");*/
+    background-repeat: no-repeat;
+
+    border-radius: 0 0 100% 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    animation: img1 5s ease-in-out infinite;
+    background-size: cover;
+    /*border: 1px solid red;*/
+    overflow: visible;
+
+}
+
+@keyframes img1 {
+    0% {
+        /* transform: scale(1.1);
+        overflow: hidden;  */
+        background-image: linear-gradient(rgba(0, 0, 120, 0.3), rgba(0, 0, 121, 0.3)), url("img/back1.jpg");
+        /* transform: scale(1.1); */
+    }
+
+    50% {
+        /* transform: scale(1.2); */
+        background-image: linear-gradient(rgba(0, 0, 120, 0.3), rgba(0, 0, 121, 0.3)), url("img/back2.jpg");
+        /* transform: scale(-1); */
+    }
+
+    70% {
+        /* transform: scale(1.4); */
+        background-image: linear-gradient(rgba(0, 0, 120, 0.3), rgba(0, 0, 121, 0.3)), url("img/back4.jpg");
+    }
+
+    100% {
+        /* transform: scale(1.5); */
+        background-image: linear-gradient(rgba(0, 0, 120, 0.3), rgba(0, 0, 121, 0.3)), url("img/back3.jpg");
+    }
+}
+
+
+
+.main .con1 {
+    text-align: center;
+    margin-top: 5%;
+
+
+}
+
+.main .con1 h6 {
+    font-weight: 20px;
+    color: white;
+
+}
+
+.main .con1 h4 {
+    font-weight: bold;
+    color: white;
+}
+
+
+.main .con3 {
+    height: 16vh;
+    width: 70%;
+    margin-left: 18%;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(0.3px);
+    display: flex;
+
+}
+
+.con3 .item1 {
+
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+
+}
+
+.con3 .item2 .search2 {
+    width: 100%;
+    height: 10vh;
+    /*border: 1px solid black;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.con3 .item2 .search2 a {
+    text-decoration: none;
+    color: rgb(180, 41, 41);
+
+}
+
+.con3 .item2 .search2 a:hover {
+    text-decoration: none;
+    color: rgb(231, 220, 220);
+
+}
+
+
+
+.con3 .search1 {
+    width: 100%;
+    height: 10vh;
+    font-size: 15px;
+    font-weight: bold;
+
+}
+
+.con3 .item2 {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /*  border: 1px solid black;*/
+}
+
+/*.con3 .item2 .search2 a{
+    color: white;
+    text-decoration: none;
+   
+}*/
+.con4 {
+    /* border: 2px solid red; */
+    margin-top: 5px;
+    font-size: 3px;
+    text-align: center;
+    color: white;
+}
+
+/* .container-fluid-1{
+    
+  /*border: 1px solid red;
+    
+
+} */
+
+.container-fluid-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /*border: 1px solid black;*/
+
+}
+
+.container-fluid-2 .container {
+    /*border: 1px solid red;*/
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.text1 {
+
+    /* border: 1px solid red;*/
+    text-align: center;
+    margin-top: 3vh;
+}
+
+.container-fluid-2 .container-3 .text1 h5 {
+    color: rgb(25, 25, 66);
+    font-weight: bold;
+
+}
+
+.text2 {
+
+    /*border: 1px solid red;*/
+    text-align: center;
+}
+
+.container-1.text1 h5 {
+    color: rgb(25, 25, 66);
+    font-weight: bold;
+    /* border: 1px solid red;*/
+
+}
+
+.container-3.text1 h5 {
+    color: rgb(25, 25, 66);
+    font-weight: bold;
+    /*border: 1px solid red;*/
+
+}
+
+/*.container-2 .text2 h6{
+    color: rgb(153, 153, 201);
+    font-size: 12px;
+    border: 1px solid red;
+}*/
+
+/*.container-5.text1 h6{
+    color: rgb(25, 25, 66);
+    font-size: 12px;
+    border: 1px solid red;
+   
+}*/
+
+
+
+.grid-container-1 {
+    display: grid;
+    /*border: 1px solid black;*/
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+    justify-content: center;
+
+}
+
+
+.grid-container-1 .card-body {
+    box-shadow: 5px 5px rgb(247, 245, 245);
+    /*border: 1px solid red;*/
+    align-content: center;
+    text-align: center;
+}
+
+.grid-container-1 .card-body .t1 {
+    text-align: center;
+}
+/*card body clickable*/
+.grid-container-1 .card-body  {
+    cursor:pointer;
+}
+.grid-container-1 .card-body .a1 {
+    color:black;
+    font-weight: 500;
+}
+
+ .a1:hover {
+    color:rgb(226, 33, 37) !important;
+    text-decoration: none !important;
+} 
+
+.grid-container-1 .icon2 {
+
+    /*border: 1px solid red;*/
+    display: flex;
+    justify-content: center;
+}
+
+/*icon class strat*/
+.icon1 {
+    color: rgb(25, 25, 66);
+    font-size: 40px;
+    /* border: 1px solid red;*/
+}
+
+.icon1:hover {
+
+
+    color: rgb(226, 33, 37);
+
+}
+
+/*icon class end*/
+
+/* job card strat*/
+.grid-container-2 {
+    display: grid;
+    /*border: 1px solid black;*/
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+    justify-content: center;
+
+}
+
+
+
+.grid-container-2 {
+    display: grid;
+    /*border: 1px solid black;*/
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+    justify-content: center;
+
+}
+
+.grid-container-2 .card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10%;
+    justify-content: center;
+    align-items: center;
+    /*background-image: linear-gradient(rgba(0, 0, 120, 0.8), rgba(0, 0, 121, 0.3));*/
+    box-shadow: 5px 5px rgb(246, 245, 247);
+}
+
+.grid-container-2 .card-body .cont2 h6 span {
+    color: rgb(226, 33, 37);
+}
+.container-fliud-3 {
+    width: 100%;
+    height: 50vh;
+    background: linear-gradient(rgba(0, 0, 120, 0.3), rgba(0, 0, 121, 0.3)), url('img/back3.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+
+}
+
+.container-fliud-3 .text1 {
+    /*width: 11vw;*/
+    height: 5vh;
+    margin-left: 10vw;
+    font-size: smaller;
+    color: rgb(246, 235, 235);
+    text-align: left;
+    font-weight: bold;
+
+}
+
+.container-fliud-3 .text1 span {
+    font-size: large;
+    color: orangered;
+    font-weight: bolder;
+
+
+}
+
+.container-fliud-3 .text2 {
+    /*width: 15vw;*/
+    height: 10vh;
+    margin-left: 10vw;
+
+    color: rgb(246, 235, 235);
+    text-align: left;
+    font-weight: bolder;
+    font-style: normal;
+
+}
+
+
+/* job card end*/
+
+
+
+/*media query start */
+
+/*pic*/
+@media (max-width: 1000px) {
+    .main {
+        border-radius: 0px;
+
+    }
+}
+
+/*con3*/
+@media (max-width:800px) {
+    .main .con3 {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        width: 80%;
+        height: 30vh;
+        justify-content: center;
+        align-items: center;
+        margin-left: 10%;
+    }
+
+    .main .con3 .item2 .search2 {
+        width: 100%;
+    }
+
+}
+
+
+
+/*media query end */
+
+/*our services start*/
+
+.con5 {
+    /*height: 65vh;*/
+    background-color: white;
+    margin-top: -6%;
+    width: 90%;
+    margin-left: 5%;
+
+
+
+}
+
+.con5 .container-6 {
+    display: flex;
+    gap: 1%;
+    margin-top: 9vh;
+    /*border: 1px solid red;*/
+
+}
+
+.con5 .container-6 .text {
+    padding-top: 5px;
+    margin-top: 0px;
+    width: 30%;
+    padding-left: 5%;
+    /* border: 1px solid red;*/
+
+}
+
+.con5 .container-6 .text h6 span {
+    color: orangered;
+    font-weight: bold;
+
+}
+
+.con5 .container-6 .text h6 {
+    color: rgb(25, 25, 66);
+}
+
+.con5 .container-6 .text h2 {
+    color: rgb(25, 25, 66);
+}
+
+
+.con5 .container-6 .text3 {
+    font-size: smaller;
+    padding-top: 2%;
+    color: rgb(25, 25, 66);
+    /*border: 1px solid red;*/
+    padding-right: 10px;
+
+}
+
+.con5 .container-7 {
+    margin-top: 7%;
+
+}
+
+.con5 .grid-container-3 {
+
+    /*display: flex;
+    flex-direction: row;*/
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 250px);
+    gap: 20px;
+    justify-content: center;
+}
+
+@media (min-width:400px) {
+    .container-fliud-3 {
+        height: 40vh;
+    }
+}
+
+
+.grid-container-3 .card-body h3 {
+    color: rgb(25, 25, 66);
+
+}
+
+.grid-container-3 .card-body {
+    text-align: center;
+    box-shadow: 5px 5px rgb(247, 245, 245);
+    border-radius: 30px;
+    /*border: 1px solid red;*/
+
+}
+
+.grid-container-3 .card {
+    border-radius: 30px;
+    /*border: 1px solid red;*/
+
+}
+
+/*our services end */
+/*see more card for job start*/
+.see-more {
+    display: flex;
+    justify-content: end;
+    width: 310%;
+}
+
+.container-fluid-2 .see-more .btn {
+    border: none;
+}
+
+/*see more card for job end*/
+
+/* Modal Overlay */
+.modal-overlay {
+    z-index: 9999;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Dark Transparent Background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+/* Modal Content */
+.modal-content {
+    background: #fff;
+    padding: 25px;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.3);
+    position: relative;
+    text-align: center;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Close Button at Bottom */
+.close-btn {
+    background: #007BFF !important; /* Primary Color */
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px; /* Space from input fields */
+    width: 350px !important;
+    /* max-width: 250px; */
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.close-btn:hover {
+    background: #0056b3; /* Darker shade on hover */
+    transform: scale(1.05);
+}
+
+/* Modal Title */
+.modal-title {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #007BFF; /* Primary Color */
+    font-weight: bold;
+}
+
+/* Modal Form */
+.modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Modal Row */
+.modal-row {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+/* Labels with Icons */
+.modal-row label {
+    font-size: 14px;
+    color: #333;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+}
+
+/* Icons */
+.modal-row label i {
+    font-size: 16px;
+    color: #007BFF;
+}
+
+/* Input Fields */
+.modal-row input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    background: #f9f9f9;
+    color: #333;
+    outline: none;
+    text-align: center;
+}
+
+/* Modal Animation */
+@keyframes fadeIn {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Show Modal */
+.modal-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}

@@ -1,0 +1,168 @@
+
+
+.container-fluid-1 .container-1{
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+   /*margin-top: 3%;
+ border:2px solid red;*/
+}
+.container-fluid-1 .container-1 .container-2{
+  
+  color:rgb(25, 25, 66);
+  font-weight: bold;
+  /*border:2px solid red;*/
+}
+.grid-container-1 {
+    display: grid;
+   
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap:15px;
+    justify-content: center;
+     /*border: 1px solid black;
+    margin-top: 3%;*/
+}
+
+
+.grid-container-1 .card-body{
+  display: flex;
+  flex-direction: column;
+  gap: 10%;
+  justify-content: center;
+  align-items: center;
+  /*background-image: linear-gradient(rgba(0, 0, 120, 0.8), rgba(0, 0, 121, 0.3));*/
+  box-shadow: 5px 5px rgb(246, 245, 247);
+    /* box-shadow: 5px 5px rgb(247, 245, 245);
+    border: 1px solid red;
+    align-content: center; */
+  
+}
+/* Card Styling */
+.card {
+  position: relative;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+/* Hover Effect */
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+/* Modal Overlay */
+.modal-overlay {
+  z-index: 9999;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Dark Transparent Background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+/* Modal Content */
+.modal-content {
+  background: #fff;
+  padding: 25px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+  text-align: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Close Button at Bottom */
+.close-btn {
+  background: #007BFF !important; /* Primary Color */
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px; /* Space from input fields */
+  width: 100vw;
+  max-width: 350px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.close-btn:hover {
+  background: #0056b3; /* Darker shade on hover */
+  transform: scale(1.05);
+}
+
+/* Modal Title */
+.modal-title {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #007BFF; /* Primary Color */
+  font-weight: bold;
+}
+
+/* Modal Form */
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Modal Row */
+.modal-row {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+/* Labels with Icons */
+.modal-row label {
+  font-size: 14px;
+  color: #333;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+/* Icons */
+.modal-row label i {
+  font-size: 16px;
+  color: #007BFF;
+}
+
+/* Input Fields */
+.modal-row input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  background: #f9f9f9;
+  color: #333;
+  outline: none;
+  text-align: center;
+}
+
+/* Modal Animation */
+@keyframes fadeIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Show Modal */
+.modal-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}

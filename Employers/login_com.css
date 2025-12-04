@@ -1,0 +1,261 @@
+/* .card{
+    overflow:hidden;
+     /* place-content: center; 
+     place-items: center;  
+     z-index: 0;
+}
+.card::before{
+    content: '';
+    position: absolute;
+    width:100px;
+    background-image: linear-gradient(180deg,rgb(0,183,255),rgb(255,48,255));
+    height:130%;
+    animation: rot 3s linear infinite;
+    transition: all 0.2s linear;
+}
+@keyframes rot {
+    from{
+        transform: ratate(0deg);
+    }
+    to{
+        transform: rotate(380deg);
+    }
+}
+.card::after{
+    content: '';
+    position: absolute;
+    background: transparent;
+    inset:5px; 
+    border-radius: 15px;   
+}
+.card div{
+    z-index:2 !important;;
+} */
+
+.body {
+    color: white;
+    background: linear-gradient(to right, rgb(90,90,90), rgb(90, 89, 100)), url(img/office2.webp);;
+   
+    background-blend-mode: multiply;
+    padding-bottom:3vh; 
+    background: linear-gradient(to right, rgba(21, 21, 187, 0.5), rgba(18, 18, 142, 0.5)), url(../index/img/office2.webp);
+    background-size: cover;
+    /* border:20px solid black; */
+}
+
+/* div {
+    font-size: 1em;
+} */
+
+.container1 {
+    width: 50vw;
+    box-shadow: 3px 4px 10px rgb(226, 222, 222);
+    background-color: transparent;
+    color: white;
+   
+    padding: 0 6vh;
+     margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 80vh;
+}
+
+.underline {
+    width: 60px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid skyblue;
+}
+
+.input {
+    background-color: transparent;
+    height: 20vh;
+    width: 52vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    margin-top: 5vh;
+    margin-bottom: 20px;
+}
+
+.inputgroup {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.inputgroup1 {
+    display: flex;
+    width: 50%;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.logo {
+    height: 17px;
+    /* margin-right: -20px; */
+    width: 17px;
+    /* margin-bottom:-2px;  */
+}
+.logo:hover{
+    color:rgb(90, 89, 100);
+}
+.input-c {
+    color: white;
+    background-color: transparent;
+    border-color: transparent;
+    border-bottom: 2px solid white;
+    box-sizing: border-box;
+    margin-left: 2vh;
+    width: 70%;
+}
+
+ .input-c::placeholder {
+ color:rgb(202,211,221);
+} 
+.btn-login {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    /* margin:0 auto;
+    margin-top:5%; */
+}
+.login{
+    background-color: transparent;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 3px 4px 10px white;
+    margin-left:0;
+}
+.login:hover{
+    background-color: white;
+    color:rgb(90, 89, 100);
+}
+.bottom {
+   margin-top:-2vh;
+}
+.bottom button{
+    background-color: transparent;
+    color:skyblue;
+    border:none;
+}
+.error{
+    height:auto;
+    width:80%;
+    background: rgba(26, 33, 96, 0.5);
+    background-blend-mode: blur(5px);
+  color:rgb(238, 231, 231);
+  box-sizing: border-box;
+  display:inline-flex;
+  border-radius: 15px;
+  box-shadow: 3px 4px 10px rgb(242, 238, 238);
+  /* margin:auto; */
+}
+/* 
+.login {
+    text-align: center;
+     /* background:linear-gradient(to right,white,transparent,white); 
+    box-shadow: 3px 4px 10px white;
+    padding: 1vh;
+} */
+
+.login a {
+    text-decoration: none;
+    color: white;
+}
+
+.register {
+    margin-top: 10px;
+}
+
+a,a:hover{
+    color: skyblue;
+    text-decoration: none;
+}
+
+.line {
+    color: black;
+}
+/* @media(max-width:1011px) { 
+    /* .signup {
+        height: 40px;
+        /* padding: 2%; 
+    } 
+    .container {
+        height: 60vh;
+        padding: 0 3vh;
+    }
+}  */
+.main{
+    margin-left:10vw;
+    text-align: center;
+}
+#togglePassword {
+    background: none;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    position: relative;
+    right: 2vw;
+    padding: 5px;
+    color: white;
+     overflow:visible; 
+}
+
+@media(min-width:1025px) {
+    .container1 {
+        width: 50vw;
+        height: 100vh;
+        padding: 5%;
+    }
+
+}
+@media(max-width:1023px) {
+    .container1 {
+        height: 50vh;
+        width: 60vw;
+        padding: 5%;
+    }
+
+    .input-c {
+        width: 80%;
+    }
+
+    .inputgroup1 {
+        width: 90%;
+    }
+    .register{
+        margin-left:30px;
+     }
+}
+ @media(max-width:500px) {
+    .container1{
+       height:70vh;
+        /* padding-left:10vw;
+        padding-right:0;
+        height: 90vh; */
+    }
+    .input-c{
+        width:80%;   
+        /* background-color: aqua; */
+    } 
+    /*.inputgroup1{
+       width:106%;
+    }
+    #togglePassword
+    {
+        right:4vw;
+    }
+     
+     .register{
+        margin-left:30px;
+     }*/
+} 
+/* .top{
+    /* margin:auto; */
+/* margin-top:-300px; */
+/* position:sticky; 
+}    */

@@ -1,0 +1,51 @@
+
+
+.grid-container-4{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+    justify-content: center;
+    background-color: rgb(25,25,66);
+    background-color:rgb(15, 15, 99);
+    width: 110vw !important;  /* Ensure it takes the full viewport width */
+    max-width: 110% !important; /* Prevent overflow issues */
+    margin: 0 ; /* Center the grid */
+    padding: 0;
+
+}
+.card1{
+    border: none;
+    background-color: rgb(25,25,66);
+    background-color:rgb(15, 15, 99);
+}
+.card1 a{
+    color: rgb(153, 153, 201);
+    font-size: 12px;
+  
+}
+.card1 h6{
+    color: rgb(153, 153, 201);
+    font-size: 12px;
+  
+}
+.card1 h3{
+    font-size: 18px;
+    text-decoration: underline skyblue 2px ;
+    color: white;
+}  
+    
+ /*.container-fluid {
+   background-color: rgb(25,25,66);
+}*/
+/*icon start*/
+.errow1{
+    color:rgb(153, 153, 201);
+}
+.errow1:hover{
+    color:orangered;
+}
+/* .i1{
+    color:rgb(66, 66, 174);
+} */
+/*icon end*/
+

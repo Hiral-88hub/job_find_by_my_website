@@ -1,0 +1,254 @@
+.underline {
+    width: 30%;
+    margin-bottom: 10px;
+    border-bottom: 2px solid skyblue;
+}/* 
+.container1{
+    text-align: center;
+    height: 80vh;
+    width:50vw;
+    display: flex; 
+    border:2px solid black;
+    flex-direction: column;
+    margin-left: 20vh;
+    align-items: center;
+}
+.box{
+    border:2px solid rgb(149, 40, 40);
+    height: 50%;
+    width:50%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+} */
+.body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 2rem 0;
+    background: linear-gradient(to right, rgb(90,90,90), rgb(90, 89, 100)), url(../index/img/office1.avif);
+    background-blend-mode:multiply;
+   background-size: cover;
+   color: white;
+  
+  }
+  
+  .container1 {
+    width: 50%;
+    /* margin: 2rem auto; */
+    margin:auto ;
+    background:transparent;
+    border-radius: 10px;
+    box-shadow: 2px 4px 8px white;
+    padding: 2rem;  
+  }
+  .form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+
+  .form-header h1 {
+    color:white;
+  }
+  
+  .sign-in-link {
+    color:white;
+    text-decoration: none;
+  }
+  
+  /* .progress-bar {
+    display: flex;
+    justify-content: space-around;
+    margin: 1rem 0;
+    flex-direction: row;
+    background-color: rgb(40, 40, 152);
+  }
+  
+  .step {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+  }
+  
+  .step.active {
+    color:white;
+   background-color:rgb(25, 25, 66) ;
+  }
+   */
+  .signup-form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-section {
+    margin-bottom: 2rem;
+  }
+  
+  .form-section h2 {
+    color:white;
+    margin-bottom: 1rem;
+  }
+  
+  .form-group {
+    margin-bottom: 1rem;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+  
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    background-color: transparent;
+    color: white;
+  }
+  .form-group input::placeholder,
+  .form-group select::placeholder,
+  .form-group textarea::placeholder{
+    color: gray;
+  }
+  .gender label {
+    display: inline-block;
+    margin-right: 1rem;
+  }
+  
+  .add-education {
+    color:white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 1rem;
+  }
+  
+  .submit-btn {
+    background-color:rgb(10, 13, 107);
+    border: none;
+    color: white;
+    padding: 1rem;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+  }
+  @media(max-width:900px)
+  {
+    .container{
+      width:80%;
+    }
+  }
+
+  .container-fluid-1{
+    background: linear-gradient(to right, rgb(90,90,90), rgb(90, 89, 100)), url(../index/img/office1.avif);
+    background-blend-mode:multiply;
+    background-size: cover;
+  }
+
+           
+
+        /* Form Container */
+        .dis{
+          /* border:3px solid red; */
+          margin-top: 35px;
+        }
+        .form-container-1 {
+            max-width: 400px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            margin: auto;
+            text-align: left;
+        }
+
+        /* Header */
+        .form-header-1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .form-header-1 h1 {
+            font-size: 24px;
+            color: #333;
+        }
+
+        /* Section Header */
+        .form-section-1 h2 {
+            font-size: 18px;
+            color: #007bff;
+        }
+
+        .underline-1 {
+            width: 50px;
+            height: 3px;
+            background: #007bff;
+            margin-bottom: 15px;
+        }
+
+        /* Radio Buttons */
+        .form-group-1 {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            transition: 0.3s;
+            background: #f8f9fa;
+            cursor: pointer;
+            margin: 5px 0;
+        }
+
+        .form-group-1:hover {
+            background: #e7f0ff;
+        }
+
+        .form-group-1 input[type="radio"] {
+            margin-right: 10px;
+            transform: scale(1.2);
+            cursor: pointer;
+        }
+
+        /* Highlight Selected Radio */
+        .form-group-1 input[type="radio"]:checked + span {
+            font-weight: bold;
+            color: #007bff;
+        }
+
+        /* Ensure full label is clickable */
+        .form-grou-1 label {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        /* Submit Button */
+        .submit-btn-1 {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+            background: #007bff;
+            color: white;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .submit-btn-1:hover {
+            background: #0056b3;
+        }
+  

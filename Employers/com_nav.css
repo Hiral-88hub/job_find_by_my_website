@@ -1,0 +1,100 @@
+/*navbar strat*/
+.bgc{
+    /* background: linear-gradient(to right, rgb(90,90,90), rgb(90, 89, 100)), url(img/a.jpg);
+      background-size: cover;
+      background-blend-mode: multiply;*/
+      background-color:rgb(22,22,66,0.9);
+   
+    background:  rgb(0, 0, 0);
+    backdrop-filter: blur(0.5px);
+  } 
+  body{
+      margin:0px;
+      /* background: linear-gradient(to right, rgb(90,90,90), rgb(90, 89, 100)), url(img/a.jpg);
+      background-size: cover;
+      background-blend-mode: multiply;*/
+  }
+  .navbar{
+     /*position: fixed !important;*/
+         width: 100%;
+      z-index: 1;
+  }
+  .navbar .nav-item .nav-link{
+      color:white !important;
+      transition: .3s;
+  
+  }
+  .navbar .nav-item .nav-link:hover{
+      box-sizing: border-box;
+      background: white;
+      color: black !important;
+      border-radius: 2px;
+  
+  }
+  .navbar .navbar-brand span{
+      color:orangered;
+      font-weight: bold;
+    
+  }
+  .navbar .navbar-brand{
+      font-weight: bold;
+      color:blue !important;
+  }
+  
+  /* Navbar base styles */
+  .navbar-nav {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+    }
+    
+    .nav-item {
+      position: relative;
+    }
+    
+    .nav-link {
+      text-decoration: none;
+      color: black;
+      padding: 10px 20px;
+      display: block;
+    }
+    
+    .nav-link:hover {
+      background-color: #f0f0f0;
+    }
+    
+    /* Submenu styles */
+    .dropdown-menu {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      top: 100%;
+      left: 0;
+      background-color: #fff;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+      display: none;
+      z-index: 1000;
+      
+    }
+    
+    .dropdown-item {
+      text-decoration: none;
+      color: black;
+      padding: 10px 20px;
+      display: block;
+    }
+    
+    .dropdown-item:hover {
+      background-color: #f0f0f0;
+    }
+    
+    /* Show submenu on hover */
+    .nav-item:hover { 
+      .dropdown-menu {
+      display: block;
+    }
+  }
+  
+  /*navbar end*/
+  

@@ -1,0 +1,145 @@
+/*navbar strat*/
+.profile-icon {
+  font-size: 30px; /* Adjust size */
+  color: white; /* White color */
+  
+}
+
+.bgc{
+  /* background: linear-gradient(to right, rgb(90,90,90), rgb(90, 89, 100)), url(img/a.jpg);
+    background-size: cover;
+    background-blend-mode: multiply;*/
+	background-color:rgb(15, 15, 99);
+} 
+body{
+	margin:0px;
+	/* background: linear-gradient(to right, rgb(90,90,90), rgb(90, 89, 100)), url(img/a.jpg);
+    background-size: cover;
+    background-blend-mode: multiply;*/
+}
+.navbar{
+   /*position: fixed !important;*/
+       width: 100%;
+    z-index: 1;
+}
+.navbar .nav-item .nav-link{
+    color:white !important;
+    transition: .3s;
+}
+.navbar .nav-item .nav-link:hover{
+    box-sizing: border-box;
+    background: white;
+    color: black !important;
+    border-radius: 2px;
+
+}
+.navbar .navbar-brand span{
+    color:orangered;
+    font-weight: bold;
+  
+}
+.navbar .navbar-brand{
+    font-weight: bold;
+    color:blue !important;
+}
+
+/* Navbar base styles */
+.navbar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+  }
+  
+  .nav-item {
+    position: relative;
+  }
+  
+  .nav-link {
+    text-decoration: none;
+    color: black;
+    padding: 10px 20px;
+    display: block;
+  }
+  
+  .nav-link:hover {
+    background-color: #f0f0f0;
+  }
+  
+   /* Submenu styles */
+   .menu {
+    list-style: none;
+    padding: 0;
+  }
+  .nav-link-1 {
+    text-decoration: none;
+    cursor: pointer;
+    color: white;
+    padding: 10px 20px;
+    display: block;
+  }
+  .nav-link-1:hover {
+    text-decoration: none;
+    background-color: #f0f0f0;
+    color: black;
+
+  }
+  .submenu1{
+  position: absolute;
+  top: 45px;
+  left: -10px; /* Moves submenu to the left */
+  list-style: none;
+  /* background:rgb(15, 15, 99) !important; */
+  width: 180px; /* Adjust as needed */
+  display: none; /* Hidden by default */
+  }
+  .submenu1 li a {
+    display:block;
+    padding: 8px;
+    text-decoration: none;
+    background-color:rgb(15, 15, 99);
+    color:white;
+    width: 180px;
+  }
+
+.submenu {
+  position: absolute;
+  top: 45px;
+  left: -120px; /* Moves submenu to the left */
+
+  
+  
+  list-style: none;
+  width: 180px; /* Adjust as needed background: #ffffff;*/
+  display: none; /* Hidden by default */
+}
+.bor1{
+  border-radius:10px;
+}
+ .submenu li a {
+  display:block;
+  padding: 8px;
+  text-decoration: none;
+  background-color:rgb(15, 15, 99);
+  color:white;
+}
+
+
+.submenu li a:hover {
+  background-color:white;
+  color:black;
+}
+.left{
+  position: relative;
+  margin-left: 20vw;
+} 
+.navbar-nav {
+  position: relative;
+}
+
+
+
+
+
+
+/*navbar end*/

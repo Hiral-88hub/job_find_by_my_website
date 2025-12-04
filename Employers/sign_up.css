@@ -1,0 +1,221 @@
+.body{
+    color:white;
+    background: linear-gradient(to right, rgba(21, 21, 187, 0.5), rgba(18, 18, 142, 0.5)), url(../index/img/o-6.avif);
+    background-size: cover;
+    background-blend-mode: multiply;
+	padding-top:6vh;
+	padding-bottom:3vh;
+    /* font-size: 1.3em; */
+    /* margin-top:6vh; */
+}
+
+/* div {
+    font-size: 1em;
+} */
+
+.containerbox{
+   width:50%;
+    box-shadow: 3px 4px 10px rgb(242, 238, 238);
+    background-color: transparent;
+    color: white;
+    /* margin: auto;  */
+    margin:auto;
+    padding: 4vh 7vh;
+    /* align-items: center; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.logo:hover{
+    color:rgb(153, 157, 196);
+}
+.underline {
+    width: 60px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid skyblue;
+}
+.input {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+   margin-top: 10vh;
+    margin-bottom: 20px;
+}
+.inputgroup {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+/* 
+.inputgroup1 {
+    display: flex;
+    width: 50%;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    margin-top: 200px;
+} */
+
+.logo{
+     height: 17px;
+     margin-right: 20px; 
+    width: 20px; 
+    /* margin-bottom:-2px;  */
+}
+
+.input-c {
+    color: white;
+    background-color: transparent;
+    border-color: transparent;
+    border-bottom: 2px solid white;
+    box-sizing: border-box;
+     /* margin-left: 2vh;    */
+     width: 85%; 
+}
+
+ .input-c::placeholder {
+ /* margin-bottom:4vh; */
+ color:rgb(187, 192, 203);
+} 
+.btn-signup {
+    display: flex;
+    justify-content: space-around!important;
+    align-items: center;
+    /* margin:0 auto; */
+    margin-top:15%;
+}
+
+.btn-signup a{
+    text-decoration: none;
+    color: rgb(235, 235, 243);
+
+}
+.btn-signup a:hover{
+    color:white;
+}
+.signup {
+    background-color: transparent;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 3px 4px 10px white;
+ 
+}
+.signup:hover{
+    background-color: rgb(227, 227, 227);
+    color:rgb(90, 89, 100);
+}
+/* .bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.signin {
+    text-align: center;
+     background:linear-gradient(to right,white,transparent,white);
+    box-shadow: 3px 4px 10px white;
+    padding: 1vh;
+}
+
+.signin a {
+    text-decoration: none;
+    color: white;
+} 
+
+.for-pass {
+    margin-top: 10px;
+}
+
+.for-pass a {
+    color: skyblue;
+    text-decoration: none;
+}
+*/
+.line {
+    color: black;
+}
+/* @media(max-width:1011px) { 
+    /* .signup {
+        height: 40px;
+        /* padding: 2%; 
+    } 
+    .container {
+        height: 60vh;
+        padding: 0 3vh;
+    }
+}  */
+#togglePassword {
+    background: none;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    position: relative;
+    right: 2vw;
+    padding: 5px;
+    color: white;
+     overflow:visible; 
+}
+
+@media(min-width:1025px) {
+    .containerbox {
+        width: 50vw;
+      
+        padding: 5%;
+    }
+
+}
+
+@media(max-width:1023px) {
+    .containerbox {
+        width: 55vw;
+        padding: 5%;
+    }
+/* 
+    .input-c {
+        /* width: 45vw; 
+    } */
+
+    .inputgroup1 {
+        width: 70%;
+    }
+}
+@media(max-width:500px) {
+    .containerbox{
+        width:70vw;
+        padding-left:10vw;
+        padding-right:0;
+    }   
+    .inputgroup1{
+       width:106%;
+    }
+    #togglePassword
+    {
+        right:4vw;
+    }
+    .input-c{
+        width:40vw;   
+        /* background-color: aqua; */
+    }   
+     .logo{
+        margin-right:4px;
+     }
+}
+
+.error{
+    height:auto;
+    width:100%;
+    background: rgba(146, 99, 99, 0.5);
+    background-blend-mode: blur(5px);
+  color:rgb(238, 231, 231);
+  box-sizing: border-box;
+  display:inline-flex;
+  border-radius: 15px;
+  box-shadow: 3px 4px 10px rgb(242, 238, 238);
+}
+/* .top{
+    /* margin:auto; */
+/* margin-top:-300px; */
+/* position:sticky; 
+}    */

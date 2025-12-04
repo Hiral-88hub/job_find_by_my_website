@@ -1,0 +1,67 @@
+2. Employer Workflow
+Start
+Register/Login
+Post Job Listing
+View Applications
+Shortlist Candidates
+Schedule Interview
+Conduct Interview
+Select Candidate
+Send Job Offer
+End
+3. Admin Workflow
+Start
+Manage Users (Approve/Deny)
+Monitor System Performance
+Handle Complaints & Support
+End
+Would you like me to create a visual representation of the activity diagram for you?
+
+
+
+
+
+
+
+You said:
+notation for activity diagrem
+ChatGPT said:
+In UML (Unified Modeling Language), an Activity Diagram uses specific notations to represent different actions, decisions, and flows. Here are the key notations:
+
+Basic Notations in Activity Diagram
+Initial Node (Start) 🔘
+
+Represented as a filled black circle.
+It indicates the starting point of the activity.
+Activity (Action) 🔲
+
+Represented as a rounded rectangle.
+It represents a task or action performed in the system (e.g., "Search for Jobs").
+Decision Node 🔺
+
+Represented as a diamond shape.
+It indicates a decision point with multiple possible outcomes (e.g., "Application Approved? Yes/No").
+Fork & Join (Parallel Processing) ⬛⬛
+
+Fork (Splitting) – A thick black bar that splits one flow into multiple concurrent flows.
+Join (Merging) – A thick black bar that synchronizes multiple flows back into a single flow.
+Control Flow (Arrow ➝)
+
+Represented as a solid arrow.
+It connects actions, showing the sequence of execution.
+Final Node (End) ⭕
+
+Represented as a black circle with an outer ring.
+It represents the termination of the process.
+Swimlanes (Optional)
+
+Used to divide responsibilities between actors (e.g., "Job Seeker", "Employer", "Admin").
+Represented as vertical or horizontal partitions.
+Example Notation for a Job Search Process
+scss
+Copy
+Edit
+🔘 (Start) → [Login/Register] → [Search Job] → 🔺 (Job Found?)
+   ↘ No → ⭕ (End)
+   ↘ Yes → [Apply for Job] → [Wait for Response] → ⭕ (End)
+Do you need a visual activity diagram for your job management system? 🚀
